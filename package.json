@@ -1,0 +1,1 @@
+{"description":"One line for being late to work: the alarm won by going silent and the snooze button filed for overtime.","engines":{"node":">=22"},"license":"MIT","name":"late-to-work-excuse-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
